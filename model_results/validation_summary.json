@@ -1,0 +1,14 @@
+{
+  "best_model_r2": {
+    "name": "Random Forest",
+    "r2": 0.5139,
+    "mae": 1.08,
+    "success_2day": 93.0
+  },
+  "best_model_mae": {
+    "name": "Random Forest",
+    "mae": 1.08,
+    "r2": 0.5139
+  },
+  "timestamp": "2026-04-21T11:47:30.561838"
+}

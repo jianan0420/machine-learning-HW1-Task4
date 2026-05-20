@@ -1,0 +1,32 @@
+Feature,標準化平均重要性
+heart_rate,3.9151197913939058
+respiratory_rate,3.4540495796002944
+copd,1.9695568204955076
+creatinine_mg_dl,1.7369329963388267
+primary_dx_group_Chest Pain,1.7078814118865822
+age,1.5853713132301568
+department_Neurology,1.4181761753610123
+primary_dx_group_Pneumonia,1.1637809624777025
+wbc_k_ul,1.1372499868365105
+primary_dx_group_Stroke,1.0767244677129257
+crp_mg_l,0.9772014693802114
+spo2,0.9172249345771342
+hemoglobin_g_dl,0.8983893244813578
+sodium_mmol_l,0.8883831349836748
+primary_dx_group_Urinary Tract Infection,0.8376498456245323
+temperature_c,0.82912419442642
+primary_dx_group_CKD Exacerbation,0.7728451122364608
+primary_dx_group_Sepsis,0.7536395723446472
+admission_type_Elective,0.611075763697145
+department_Infectious Disease,0.553947788431786
+department_Cardiology,0.5092015988686223
+glucose_mg_dl,0.5086822878391113
+department_Nephrology,0.473235039942535
+diastolic_bp,0.4326364522391531
+systolic_bp,0.4227551568995511
+potassium_mmol_l,0.39603465635598717
+admission_type_Urgent,0.37555454897883206
+department_Internal Medicine,0.27277633152431086
+hypertension,0.2469874727603915
+primary_dx_group_Heart Failure,0.09023070022884833
+department_Pulmonology,0.06758097175518159

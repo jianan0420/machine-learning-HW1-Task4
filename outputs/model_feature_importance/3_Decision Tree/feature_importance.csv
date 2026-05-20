@@ -1,0 +1,32 @@
+Feature,Importance
+diastolic_bp,0.0
+hypertension,0.0
+primary_dx_group_Pneumonia,0.0
+primary_dx_group_Sepsis,0.0
+primary_dx_group_Urinary Tract Infection,0.0
+department_Pulmonology,0.0
+department_Nephrology,0.0
+primary_dx_group_Stroke,0.0
+primary_dx_group_CKD Exacerbation,0.0
+primary_dx_group_Heart Failure,0.0
+department_Infectious Disease,0.0
+department_Cardiology,0.001663027463623105
+admission_type_Elective,0.0017791878885397127
+hemoglobin_g_dl,0.003094497552079101
+department_Internal Medicine,0.00502114832684086
+admission_type_Urgent,0.006224837048733011
+potassium_mmol_l,0.008825832416391744
+glucose_mg_dl,0.012622930845275333
+sodium_mmol_l,0.027266556373203476
+systolic_bp,0.028856933701934002
+primary_dx_group_Chest Pain,0.028892644893534783
+spo2,0.030841587073379636
+crp_mg_l,0.0342419247256956
+temperature_c,0.034312257489075036
+age,0.037943492276291235
+wbc_k_ul,0.04459160087071509
+department_Neurology,0.07098612686786175
+creatinine_mg_dl,0.08115904974015516
+copd,0.09519234547324802
+respiratory_rate,0.1889606621895366
+heart_rate,0.25752335678388677
