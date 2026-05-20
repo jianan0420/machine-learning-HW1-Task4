@@ -159,28 +159,6 @@ python notebooks/data_analysis.py
 
 ---
 
-## GitHub 上傳說明
-
-本專案已整理為可直接上傳 GitHub 的版本：
-
-- `.gitignore` 已排除 `.venv/`、`__pycache__/`、IDE 設定與系統暫存檔。
-- `data/` 保留 synthetic data，未包含真實患者個資。
-- `processed_data/`、`models/`、`model_results/`、`outputs/` 保留，方便審查者直接查看已產生的資料、模型、效能與圖表。
-- 單一檔案大小皆低於一般 GitHub 上傳限制，目前不需要 Git LFS。
-
-首次上傳可使用：
-
-```bash
-git init
-git add .
-git commit -m "Initial EHR length-of-stay prediction project"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
-```
-
----
-
 ## 五個模型效能摘要
 
 | 模型 | Train MSE | Test MSE | Train MAE | Test MAE | Test R² |
